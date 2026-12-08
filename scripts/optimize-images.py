@@ -17,9 +17,9 @@ from PIL import Image
 PUBLIC = Path('public')
 PHOTOS = PUBLIC / 'assets/photos'
 MANIFEST = Path('src/content/image-manifest.json')
-# The 60th anniversary logo (gold G and crest) is the one the site shows; the original
+# The 60th anniversary logo (gold G and crest, with a faint dark glow so the gold stands out) is the one the site shows; the original
 # black and white logos are kept so it can be switched back after the anniversary year.
-LOGOS = [('logo-goya-60-ink.png', 400), ('logo-goya-60-white.png', 400),
+LOGOS = [('logo-goya-60-ink-v2.png', 400), ('logo-goya-60-white-v2.png', 400),
          ('logo-goya-ink.png', 400), ('logo-goya-white.png', 400), ('seal-white.png', 160)]
 
 
