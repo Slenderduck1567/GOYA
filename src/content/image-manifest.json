@@ -642,24 +642,6 @@
     "medium": "/assets/photos/steki-zeibekiko-1-960.webp",
     "mediumWidth": 960
   },
-  "/assets/photos/steki-zeibekiko-2.jpg": {
-    "src": "/assets/photos/steki-zeibekiko-2.webp",
-    "small": "/assets/photos/steki-zeibekiko-2-640.webp",
-    "width": 1280,
-    "height": 853,
-    "smallWidth": 640,
-    "medium": "/assets/photos/steki-zeibekiko-2-960.webp",
-    "mediumWidth": 960
-  },
-  "/assets/photos/steki-zeibekiko-3.jpg": {
-    "src": "/assets/photos/steki-zeibekiko-3.webp",
-    "small": "/assets/photos/steki-zeibekiko-3-640.webp",
-    "width": 1280,
-    "height": 853,
-    "smallWidth": 640,
-    "medium": "/assets/photos/steki-zeibekiko-3-960.webp",
-    "mediumWidth": 960
-  },
   "/assets/photos/tavli-board.jpg": {
     "src": "/assets/photos/tavli-board.webp",
     "small": "/assets/photos/tavli-board-640.webp",
@@ -667,6 +649,60 @@
     "height": 590,
     "smallWidth": 640,
     "medium": "/assets/photos/tavli-board-960.webp",
+    "mediumWidth": 960
+  },
+  "/assets/photos/steki-food.jpg": {
+    "src": "/assets/photos/steki-food.webp",
+    "small": "/assets/photos/steki-food-640.webp",
+    "width": 1280,
+    "height": 853,
+    "smallWidth": 640,
+    "medium": "/assets/photos/steki-food-960.webp",
+    "mediumWidth": 960
+  },
+  "/assets/photos/steki-friends.jpg": {
+    "src": "/assets/photos/steki-friends.webp",
+    "small": "/assets/photos/steki-friends-640.webp",
+    "width": 1280,
+    "height": 853,
+    "smallWidth": 640,
+    "medium": "/assets/photos/steki-friends-960.webp",
+    "mediumWidth": 960
+  },
+  "/assets/photos/steki-mc.jpg": {
+    "src": "/assets/photos/steki-mc.webp",
+    "small": "/assets/photos/steki-mc-640.webp",
+    "width": 1280,
+    "height": 853,
+    "smallWidth": 640,
+    "medium": "/assets/photos/steki-mc-960.webp",
+    "mediumWidth": 960
+  },
+  "/assets/photos/steki-table.jpg": {
+    "src": "/assets/photos/steki-table.webp",
+    "small": "/assets/photos/steki-table-640.webp",
+    "width": 1280,
+    "height": 853,
+    "smallWidth": 640,
+    "medium": "/assets/photos/steki-table-960.webp",
+    "mediumWidth": 960
+  },
+  "/assets/photos/steki-verandah-lights.jpg": {
+    "src": "/assets/photos/steki-verandah-lights.webp",
+    "small": "/assets/photos/steki-verandah-lights-640.webp",
+    "width": 1280,
+    "height": 853,
+    "smallWidth": 640,
+    "medium": "/assets/photos/steki-verandah-lights-960.webp",
+    "mediumWidth": 960
+  },
+  "/assets/photos/steki-verandah-pair.jpg": {
+    "src": "/assets/photos/steki-verandah-pair.webp",
+    "small": "/assets/photos/steki-verandah-pair-640.webp",
+    "width": 1280,
+    "height": 853,
+    "smallWidth": 640,
+    "medium": "/assets/photos/steki-verandah-pair-960.webp",
     "mediumWidth": 960
   }
 }

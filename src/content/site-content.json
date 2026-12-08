@@ -219,7 +219,7 @@
       "category": "Steki",
       "title": "To Steki: February",
       "venue": "GOYA House, 22 Browning Street, South Brisbane",
-      "photo": "/assets/photos/steki-zeibekiko-2.jpg",
+      "photo": "/assets/photos/steki-verandah-lights.jpg",
       "blurb": "To Steki is our monthly night at GOYA House: music, food and the parea, on the last Friday of the month. The theme and entry details for this one will be announced on Instagram closer to the night.",
       "tags": [
         "Steki",
@@ -246,7 +246,7 @@
       "category": "Steki",
       "title": "To Steki: March",
       "venue": "GOYA House, 22 Browning Street, South Brisbane",
-      "photo": "/assets/photos/steki-zeibekiko-3.jpg",
+      "photo": "/assets/photos/steki-food.jpg",
       "blurb": "To Steki is our monthly night at GOYA House: music, food and the parea, on the last Friday of the month. The theme and entry details for this one will be announced on Instagram closer to the night.",
       "tags": [
         "Steki",
@@ -260,7 +260,8 @@
       "price": null,
       "dressCode": null,
       "accessibility": null,
-      "updatesUrl": "https://www.instagram.com/goya.brisbane/"
+      "updatesUrl": "https://www.instagram.com/goya.brisbane/",
+      "photoPos": "center 35%"
     },
     {
       "id": "trella-27",
@@ -501,9 +502,9 @@
       "caption": "Make yourself at home."
     },
     {
-      "src": "/assets/photos/steki-zeibekiko-2.jpg",
-      "alt": "A zeibekiko in the middle of the Steki crowd",
-      "caption": "Everyone gets a turn."
+      "src": "/assets/photos/steki-friends.jpg",
+      "alt": "Four friends in costume at a Steki night at GOYA House",
+      "caption": "Dress code: optional. Commitment: total."
     }
   ],
   "albums": [

@@ -1733,3 +1733,22 @@ p a:not([class]) { text-decoration: underline; text-underline-offset: 3px; text-
     object-position: center 45%;
   }
 }
+
+/* Four photos from a Steki night on the GOYA House page. */
+.steki-strip {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+.steki-strip img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center 35%;
+}
+@media (min-width: 760px) {
+  .steki-strip {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+  }
+}

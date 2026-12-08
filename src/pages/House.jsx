@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { SITE } from "../site.js";
 import { Footer } from "../Chrome.jsx";
 import { PageHero, MapEmbed } from "../shared.jsx";
+import { SmartImage } from "../components/SmartImage.jsx";
 export default function House() {
   return (
     <>
@@ -56,6 +57,27 @@ export default function House() {
               <dd>Members and guests. No membership needed to come along.</dd>
             </div>
           </dl>
+        </div>
+      </section>
+      <section className="container section steki-nights" aria-labelledby="steki-nights-heading">
+        <div className="section-top">
+          <div>
+            <span className="eyebrow">A night at the Steki</span>
+            <h2 id="steki-nights-heading">Food, music, parea.</h2>
+          </div>
+          <Link className="text-link" to="/gallery">
+            More photos ↗
+          </Link>
+        </div>
+        <div className="steki-strip">
+          {[
+            ["steki-mc", "The room gathered around the MC at a Steki night"],
+            ["steki-table", "Food being served at the Steki"],
+            ["steki-verandah-pair", "Two friends on the verandah under the lights"],
+            ["steki-zeibekiko-1", "A zeibekiko in the middle of the room with the crowd around"],
+          ].map(([file, alt]) => (
+            <SmartImage key={file} src={`/assets/photos/${file}.jpg`} alt={alt} loading="lazy" sizes="(min-width: 760px) 25vw, 50vw" />
+          ))}
         </div>
       </section>
       <section className="sand-section">
