@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { Footer } from '../Chrome.jsx';
 import { PageIntro } from '../shared.jsx';
+import { SmartImage } from '../components/SmartImage.jsx';
 // The Sport page. It lives at /netball because that address was shared while the netball
 // team was recruiting; old links and QR codes keep working.
 export default function Netball() {
@@ -32,11 +33,9 @@ export default function Netball() {
     </section>
     <section className="sand-section">
       <div className="container section editorial-split">
-        <div>
+        <div className="editorial-copy">
           <span className="eyebrow">GOYA Netball · 2026</span>
           <h2>Grand finalists<br />in season one.</h2>
-        </div>
-        <div className="editorial-copy">
           <p className="lead">A 32–2 win in their second game. A grand final by October.</p>
           <p>
             GOYA Netball played their first season at the UQ netball courts in 2026 and went all
@@ -45,6 +44,10 @@ export default function Netball() {
           </p>
           <Link className="text-link" to="/stories#netball-runners-up-2026">Read the story ↗</Link>
         </div>
+        <figure>
+          <SmartImage src="/assets/photos/netball-team.jpg" alt="The GOYA Netball team with the Greek flag on the UQ courts" loading="lazy" />
+          <figcaption>GOYA Netball at the UQ courts.</figcaption>
+        </figure>
       </div>
     </section>
     <section className="container section archive-note">

@@ -569,5 +569,104 @@
     "smallWidth": 640,
     "medium": "/assets/photos/trella-trella-shades-960.webp",
     "mediumWidth": 960
+  },
+  "/assets/photos/gold-coast-crew.jpg": {
+    "src": "/assets/photos/gold-coast-crew.webp",
+    "small": "/assets/photos/gold-coast-crew-640.webp",
+    "width": 1080,
+    "height": 600,
+    "smallWidth": 640,
+    "medium": "/assets/photos/gold-coast-crew-960.webp",
+    "mediumWidth": 960
+  },
+  "/assets/photos/gold-coast-stall.jpg": {
+    "src": "/assets/photos/gold-coast-stall.webp",
+    "small": "/assets/photos/gold-coast-stall-640.webp",
+    "width": 1080,
+    "height": 600,
+    "smallWidth": 640,
+    "medium": "/assets/photos/gold-coast-stall-960.webp",
+    "mediumWidth": 960
+  },
+  "/assets/photos/netball-team.jpg": {
+    "src": "/assets/photos/netball-team.webp",
+    "small": "/assets/photos/netball-team-640.webp",
+    "width": 1080,
+    "height": 1440,
+    "smallWidth": 640,
+    "medium": "/assets/photos/netball-team-960.webp",
+    "mediumWidth": 960
+  },
+  "/assets/photos/steki-costume-group.jpg": {
+    "src": "/assets/photos/steki-costume-group.webp",
+    "small": "/assets/photos/steki-costume-group-640.webp",
+    "width": 1280,
+    "height": 853,
+    "smallWidth": 640,
+    "medium": "/assets/photos/steki-costume-group-960.webp",
+    "mediumWidth": 960
+  },
+  "/assets/photos/steki-couch.jpg": {
+    "src": "/assets/photos/steki-couch.webp",
+    "small": "/assets/photos/steki-couch-640.webp",
+    "width": 1280,
+    "height": 853,
+    "smallWidth": 640,
+    "medium": "/assets/photos/steki-couch-960.webp",
+    "mediumWidth": 960
+  },
+  "/assets/photos/steki-dance.jpg": {
+    "src": "/assets/photos/steki-dance.webp",
+    "small": "/assets/photos/steki-dance-640.webp",
+    "width": 1280,
+    "height": 853,
+    "smallWidth": 640,
+    "medium": "/assets/photos/steki-dance-960.webp",
+    "mediumWidth": 960
+  },
+  "/assets/photos/steki-verandah.jpg": {
+    "src": "/assets/photos/steki-verandah.webp",
+    "small": "/assets/photos/steki-verandah-640.webp",
+    "width": 1280,
+    "height": 853,
+    "smallWidth": 640,
+    "medium": "/assets/photos/steki-verandah-960.webp",
+    "mediumWidth": 960
+  },
+  "/assets/photos/steki-zeibekiko-1.jpg": {
+    "src": "/assets/photos/steki-zeibekiko-1.webp",
+    "small": "/assets/photos/steki-zeibekiko-1-640.webp",
+    "width": 1280,
+    "height": 853,
+    "smallWidth": 640,
+    "medium": "/assets/photos/steki-zeibekiko-1-960.webp",
+    "mediumWidth": 960
+  },
+  "/assets/photos/steki-zeibekiko-2.jpg": {
+    "src": "/assets/photos/steki-zeibekiko-2.webp",
+    "small": "/assets/photos/steki-zeibekiko-2-640.webp",
+    "width": 1280,
+    "height": 853,
+    "smallWidth": 640,
+    "medium": "/assets/photos/steki-zeibekiko-2-960.webp",
+    "mediumWidth": 960
+  },
+  "/assets/photos/steki-zeibekiko-3.jpg": {
+    "src": "/assets/photos/steki-zeibekiko-3.webp",
+    "small": "/assets/photos/steki-zeibekiko-3-640.webp",
+    "width": 1280,
+    "height": 853,
+    "smallWidth": 640,
+    "medium": "/assets/photos/steki-zeibekiko-3-960.webp",
+    "mediumWidth": 960
+  },
+  "/assets/photos/tavli-board.jpg": {
+    "src": "/assets/photos/tavli-board.webp",
+    "small": "/assets/photos/tavli-board-640.webp",
+    "width": 1280,
+    "height": 590,
+    "smallWidth": 640,
+    "medium": "/assets/photos/tavli-board-960.webp",
+    "mediumWidth": 960
   }
 }

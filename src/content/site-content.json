@@ -135,8 +135,8 @@
       "free": true,
       "title": "Tavli Competition",
       "venue": "GOYA House, 22 Browning Street, South Brisbane",
-      "photo": "/assets/photos/goya-banner-team.jpg",
-      "photoPos": "center 58%",
+      "photo": "/assets/photos/tavli-board.jpg",
+      "photoPos": "62% center",
       "blurb": "Bring your best game to GOYA House. Our tavli competition kicks off at 12pm on Sunday 13 December, straight after church. Entry is free, so grab a friend and a board.",
       "tags": [
         "Social",
@@ -164,7 +164,7 @@
       "tone": "accent",
       "title": "To Steki: January",
       "venue": "GOYA House, 22 Browning Street, South Brisbane",
-      "photo": "/assets/photos/goya-flag.jpg",
+      "photo": "/assets/photos/steki-zeibekiko-1.jpg",
       "blurb": "To Steki is our monthly night at GOYA House: music, food and the parea, on the last Friday of the month. The theme and entry details for this one will be announced on Instagram closer to the night.",
       "tags": [
         "Steki",
@@ -219,7 +219,7 @@
       "category": "Steki",
       "title": "To Steki: February",
       "venue": "GOYA House, 22 Browning Street, South Brisbane",
-      "photo": "/assets/photos/gazi-night.jpg",
+      "photo": "/assets/photos/steki-zeibekiko-2.jpg",
       "blurb": "To Steki is our monthly night at GOYA House: music, food and the parea, on the last Friday of the month. The theme and entry details for this one will be announced on Instagram closer to the night.",
       "tags": [
         "Steki",
@@ -246,7 +246,7 @@
       "category": "Steki",
       "title": "To Steki: March",
       "venue": "GOYA House, 22 Browning Street, South Brisbane",
-      "photo": "/assets/photos/trella-shades-duo.jpg",
+      "photo": "/assets/photos/steki-zeibekiko-3.jpg",
       "blurb": "To Steki is our monthly night at GOYA House: music, food and the parea, on the last Friday of the month. The theme and entry details for this one will be announced on Instagram closer to the night.",
       "tags": [
         "Steki",
@@ -464,9 +464,58 @@
       "src": "/assets/photos/trella-crowd-phones.jpg",
       "alt": "The crowd singing along with phones in the air",
       "caption": "Everyone knows the words."
+    },
+    {
+      "src": "/assets/photos/steki-dance.jpg",
+      "alt": "Two friends dancing in the middle of the room at a Steki night",
+      "caption": "Zeibekiko at the Steki."
+    },
+    {
+      "src": "/assets/photos/steki-costume-group.jpg",
+      "alt": "Friends in costume at the Steki costume party",
+      "caption": "ΧΑΡΑΚΤΗΡΕΣ, all of them."
+    },
+    {
+      "src": "/assets/photos/gold-coast-stall.jpg",
+      "alt": "Volunteers at the Greek coffee stall at the Gold Coast Greek Festival",
+      "caption": "Frappes on tap, Gold Coast."
+    },
+    {
+      "src": "/assets/photos/netball-team.jpg",
+      "alt": "The GOYA Netball team with the Greek flag on the court",
+      "caption": "Grand finalists."
+    },
+    {
+      "src": "/assets/photos/steki-verandah.jpg",
+      "alt": "Friends on the verandah at GOYA House under the lights",
+      "caption": "Out on the verandah."
+    },
+    {
+      "src": "/assets/photos/gold-coast-crew.jpg",
+      "alt": "The volunteer crew behind the stall at the Gold Coast Greek Festival",
+      "caption": "Three groups, one stall."
+    },
+    {
+      "src": "/assets/photos/steki-couch.jpg",
+      "alt": "Friends in costume on the couch at GOYA House",
+      "caption": "Make yourself at home."
+    },
+    {
+      "src": "/assets/photos/steki-zeibekiko-2.jpg",
+      "alt": "A zeibekiko in the middle of the Steki crowd",
+      "caption": "Everyone gets a turn."
     }
   ],
   "albums": [
+    {
+      "id": "steki-xaraktires-2026",
+      "title": "To Steki: ΧΑΡΑΚΤΗΡΕΣ",
+      "year": 2026,
+      "description": "Every photo from October’s costume party at GOYA House.",
+      "cover": "/assets/photos/steki-costume-group.jpg",
+      "coverNote": "GOYA community photograph",
+      "url": "https://drive.google.com/drive/folders/1nP-TlqIDI1GViQ_113VZAzRjXClMax_a"
+    },
     {
       "id": "trella-2026",
       "title": "Trella 2026",
@@ -491,28 +540,31 @@
       "id": "gold-coast-greek-festival-2026",
       "title": "Two days, one very busy frappe stall.",
       "eyebrow": "On the road · November 2026",
-      "image": null,
+      "image": "/assets/photos/gold-coast-crew.jpg",
       "summary": "GOYA Brisbane teamed up with Hellenic Dancers and CYB to run the Greek coffee and frappe stall at the Gold Coast Greek Festival.",
       "body": "On 31 October and 1 November, around 8,500 people came to HOTA for the Gold Coast Greek Festival: Greek dancing, plate smashing, Saturday night fireworks and more than 110,000 loukoumades. Our volunteers spent the weekend behind the coffee machine with Hellenic Dancers and CYB. Ευχαριστώ to everyone who gave up their weekend to help.",
-      "url": "https://www.instagram.com/goya.brisbane/p/DfrNPOyEw6Q/"
+      "url": "https://www.instagram.com/goya.brisbane/p/DfrNPOyEw6Q/",
+      "imageAlt": "GOYA, Hellenic Dancers and CYB volunteers at the frappe stall"
     },
     {
       "id": "steki-costume-night-2026",
       "title": "ΧΑΡΑΚΤΗΡΕΣ: the costume Steki.",
       "eyebrow": "At the Steki · October 2026",
-      "image": null,
+      "image": "/assets/photos/steki-costume-group.jpg",
       "summary": "October’s Steki turned GOYA House into a costume party, with prizes for the best dressed.",
       "body": "On Friday 23 October the parea arrived at GOYA House in character for To Steki: ΧΑΡΑΚΤΗΡΕΣ. Food, music, a few very committed costumes and a best-dressed prize to finish the night. Thanks to everyone who came along and made it a great one.",
-      "url": "https://www.instagram.com/goya.brisbane/p/De6Dytlk6CV/"
+      "url": "https://www.instagram.com/goya.brisbane/p/De6Dytlk6CV/",
+      "imageAlt": "Friends in costume at the Steki costume party at GOYA House"
     },
     {
       "id": "netball-runners-up-2026",
       "title": "Runners-up, and proud of our girls.",
       "eyebrow": "On the court · October 2026",
-      "image": null,
+      "image": "/assets/photos/netball-team.jpg",
       "summary": "GOYA Netball finished their season as grand finalists at UQ.",
       "body": "The season started with a 32–2 win in just the team’s second game and ended in the grand final at the UQ netball courts on Monday 26 October. The girls finished runners-up, with the parea on the sideline all the way. Netball has wrapped up for now; our mixed social touch team is on the field on Monday nights.",
-      "url": "https://www.instagram.com/goya.brisbane/p/DfGqCBeTM2r/"
+      "url": "https://www.instagram.com/goya.brisbane/p/DfGqCBeTM2r/",
+      "imageAlt": "The GOYA Netball team with the Greek flag on the UQ courts"
     },
     {
       "id": "trella-2026",
