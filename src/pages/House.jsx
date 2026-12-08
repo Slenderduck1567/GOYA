@@ -45,8 +45,10 @@ export default function House() {
             <div>
               <dt>Monthly Steki</dt>
               <dd>
-                A special Friday night of music, souvla and parea. Dates
-                announced with each event.
+                The last Friday of the month, from 7:30pm: music, food and
+                parea. In 2027: 29 Jan, 26 Feb, 26 Mar, 7 May, 25 Jun, 30 Jul,
+                27 Aug, 24 Sep and 26 Nov, with a November date to come. No
+                Steki in late May (Paniyiri) or December.
               </dd>
             </div>
             <div>

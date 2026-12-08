@@ -6,13 +6,13 @@
       "day": "01",
       "month": "OCT",
       "dow": "THU",
-      "time": "5 PM\u20137 PM",
+      "time": "5 PM–7 PM",
       "category": "Social",
       "title": "Meet Anastasia",
       "venue": "Cyprus House, 4 Vulture Street, West End",
       "photo": "/assets/photos/goya-banner-team.jpg",
       "photoPos": "top",
-      "blurb": "Welcome Anastasia to Brisbane before Friday\u2019s concert. Join GOYA and Brisbane\u2019s Greek and Cypriot associations at Cyprus House for a meet-and-greet on Thursday 1 October, from 5pm to 7pm.",
+      "blurb": "Welcome Anastasia to Brisbane before Friday’s concert. Join GOYA and Brisbane’s Greek and Cypriot associations at Cyprus House for a meet-and-greet on Thursday 1 October, from 5pm to 7pm.",
       "tags": [
         "GOYA Weekend",
         "Social"
@@ -32,7 +32,7 @@
       "id": "anastasia",
       "featured": true,
       "updatesUrl": "https://www.instagram.com/goya.brisbane/p/DcubarZTZ3K/",
-      "entryNote": "See the organiser\u2019s announcement for booking enquiries. A start time and direct ticket link have not been verified.",
+      "entryNote": "See the organiser’s announcement for booking enquiries. A start time and direct ticket link have not been verified.",
       "year": 2026,
       "day": "02",
       "month": "OCT",
@@ -69,14 +69,14 @@
       "day": "03",
       "month": "OCT",
       "dow": "SAT",
-      "time": "Gates 11:30 AM \u00b7 Kick-off 12 PM",
+      "time": "Gates 11:30 AM · Kick-off 12 PM",
       "category": "Sports",
       "tone": "sand",
       "free": false,
       "title": "Aegean Cup",
       "venue": "Olympic FC, Goodwin Park, Yeronga",
       "photo": "/assets/photos/aegean-cup.jpg",
-      "blurb": "Our weekend football comp, run with the Kos community of Brisbane \u2014 8 teams representing the Greek islands, 2 groups, 1 champion. Teams, trophies and plenty of filotimo. Interstate parea, this one is well worth the trip. Follow @aegeancup for the draw and updates.",
+      "blurb": "Our weekend football comp, run with the Kos community of Brisbane — 8 teams representing the Greek islands, 2 groups, 1 champion. Teams, trophies and plenty of filotimo. Interstate parea, this one is well worth the trip. Follow @aegeancup for the draw and updates.",
       "tags": [
         "GOYA Weekend",
         "Sports"
@@ -107,7 +107,7 @@
       "title": "Aegean Cup After Party",
       "venue": "Olympic FC Function Hall, Yeronga",
       "photo": "/assets/photos/kefi-night.jpg",
-      "blurb": "The Aegean Cup continues after the final whistle. Join the parea for the Aegean Cup After Party on Saturday 3 October. Head to Olympic FC Function Hall from 9pm for a night with Brisbane\u2019s Greek community. This event is strictly 18+.",
+      "blurb": "The Aegean Cup continues after the final whistle. Join the parea for the Aegean Cup After Party on Saturday 3 October. Head to Olympic FC Function Hall from 9pm for a night with Brisbane’s Greek community. This event is strictly 18+.",
       "tags": [
         "GOYA Weekend",
         "Social"
@@ -120,12 +120,213 @@
       "price": null,
       "dressCode": null,
       "accessibility": null
+    },
+    {
+      "id": "tavli-competition-dec-2026",
+      "featured": true,
+      "updatesUrl": "https://www.instagram.com/goya.brisbane/p/DgrMw1ZhmKs/",
+      "entryNote": "Free entry. Play starts at 12pm, after church.",
+      "year": 2026,
+      "day": "13",
+      "month": "DEC",
+      "dow": "SUN",
+      "time": "12 PM start",
+      "category": "Social",
+      "free": true,
+      "title": "Tavli Competition",
+      "venue": "GOYA House, 22 Browning Street, South Brisbane",
+      "photo": "/assets/photos/goya-banner-team.jpg",
+      "photoPos": "center 58%",
+      "blurb": "Bring your best game to GOYA House. Our tavli competition kicks off at 12pm on Sunday 13 December, straight after church. Entry is free, so grab a friend and a board.",
+      "tags": [
+        "Social",
+        "GOYA House"
+      ],
+      "ticketUrl": null,
+      "date": "2026-12-13",
+      "startTime": "12:00",
+      "archiveAt": "2026-12-13T18:00:00+10:00",
+      "endTime": null,
+      "price": "Free entry",
+      "dressCode": null,
+      "accessibility": null
+    },
+    {
+      "id": "steki-january-2027",
+      "featured": true,
+      "entryNote": "Entry details are confirmed in the announcement for each Steki. Follow @goya.brisbane for the theme and what to bring.",
+      "year": 2027,
+      "day": "29",
+      "month": "JAN",
+      "dow": "FRI",
+      "time": "7:30 PM",
+      "category": "Steki",
+      "tone": "accent",
+      "title": "To Steki: January",
+      "venue": "GOYA House, 22 Browning Street, South Brisbane",
+      "photo": "/assets/photos/goya-flag.jpg",
+      "blurb": "To Steki is our monthly night at GOYA House: music, food and the parea, on the last Friday of the month. The theme and entry details for this one will be announced on Instagram closer to the night.",
+      "tags": [
+        "Steki",
+        "Social"
+      ],
+      "ticketUrl": null,
+      "date": "2027-01-29",
+      "startTime": "19:30",
+      "archiveAt": "2027-01-30T03:00:00+10:00",
+      "endTime": null,
+      "price": null,
+      "dressCode": null,
+      "accessibility": null,
+      "updatesUrl": "https://www.instagram.com/goya.brisbane/"
+    },
+    {
+      "id": "agm-2027",
+      "featured": true,
+      "entryNote": "Venue and meeting details to be confirmed. Follow @goya.brisbane for updates.",
+      "year": 2027,
+      "day": "30",
+      "month": "JAN",
+      "dow": "SAT",
+      "time": "2 PM",
+      "category": "Community",
+      "tone": "sand",
+      "title": "GOYA Annual General Meeting",
+      "venue": "Venue to be confirmed",
+      "photo": "/assets/photos/committee-2026.jpg",
+      "blurb": "GOYA Brisbane’s Annual General Meeting, at 2pm on Saturday 30 January 2027. Hear what the committee has been working on, meet the people behind the parea and find out how to get involved in our 60th year. The venue and meeting details will be shared soon.",
+      "tags": [
+        "Community"
+      ],
+      "ticketUrl": null,
+      "date": "2027-01-30",
+      "startTime": "14:00",
+      "archiveAt": "2027-01-30T18:00:00+10:00",
+      "endTime": null,
+      "price": null,
+      "dressCode": null,
+      "accessibility": null,
+      "updatesUrl": "https://www.instagram.com/goya.brisbane/"
+    },
+    {
+      "id": "steki-february-2027",
+      "entryNote": "Entry details are confirmed in the announcement for each Steki. Follow @goya.brisbane for the theme and what to bring.",
+      "year": 2027,
+      "day": "26",
+      "month": "FEB",
+      "dow": "FRI",
+      "time": "7:30 PM",
+      "category": "Steki",
+      "title": "To Steki: February",
+      "venue": "GOYA House, 22 Browning Street, South Brisbane",
+      "photo": "/assets/photos/gazi-night.jpg",
+      "blurb": "To Steki is our monthly night at GOYA House: music, food and the parea, on the last Friday of the month. The theme and entry details for this one will be announced on Instagram closer to the night.",
+      "tags": [
+        "Steki",
+        "Social"
+      ],
+      "ticketUrl": null,
+      "date": "2027-02-26",
+      "startTime": "19:30",
+      "archiveAt": "2027-02-27T03:00:00+10:00",
+      "endTime": null,
+      "price": null,
+      "dressCode": null,
+      "accessibility": null,
+      "updatesUrl": "https://www.instagram.com/goya.brisbane/"
+    },
+    {
+      "id": "steki-march-2027",
+      "entryNote": "Entry details are confirmed in the announcement for each Steki. Follow @goya.brisbane for the theme and what to bring.",
+      "year": 2027,
+      "day": "26",
+      "month": "MAR",
+      "dow": "FRI",
+      "time": "7:30 PM",
+      "category": "Steki",
+      "title": "To Steki: March",
+      "venue": "GOYA House, 22 Browning Street, South Brisbane",
+      "photo": "/assets/photos/trella-shades-duo.jpg",
+      "blurb": "To Steki is our monthly night at GOYA House: music, food and the parea, on the last Friday of the month. The theme and entry details for this one will be announced on Instagram closer to the night.",
+      "tags": [
+        "Steki",
+        "Social"
+      ],
+      "ticketUrl": null,
+      "date": "2027-03-26",
+      "startTime": "19:30",
+      "archiveAt": "2027-03-27T03:00:00+10:00",
+      "endTime": null,
+      "price": null,
+      "dressCode": null,
+      "accessibility": null,
+      "updatesUrl": "https://www.instagram.com/goya.brisbane/"
+    },
+    {
+      "id": "trella-27",
+      "featured": true,
+      "entryNote": "Venue, tickets and start time to be announced. Follow @goya.brisbane.",
+      "year": 2027,
+      "day": "23",
+      "month": "MAY",
+      "dow": "SUN",
+      "time": "Time TBA",
+      "category": "Social",
+      "tone": "accent",
+      "title": "Trella ’27",
+      "venue": "Venue to be announced",
+      "photo": "/assets/photos/trella-crowd-purple.jpg",
+      "blurb": "Trella is back. Our Paniyiri after-party returns on the Sunday night of Paniyiri weekend, 23 May 2027. Venue, tickets and the line-up will be announced closer to the date.",
+      "tags": [
+        "Social",
+        "Paniyiri"
+      ],
+      "ticketUrl": null,
+      "date": "2027-05-23",
+      "startTime": null,
+      "archiveAt": "2027-05-24T06:00:00+10:00",
+      "endTime": null,
+      "price": null,
+      "dressCode": null,
+      "accessibility": null,
+      "updatesUrl": "https://www.instagram.com/goya.brisbane/"
+    },
+    {
+      "id": "goya-60th-anniversary-ball",
+      "featured": true,
+      "entryNote": "Save the date. Venue and tickets to be announced.",
+      "year": 2027,
+      "day": "23",
+      "month": "OCT",
+      "dow": "SAT",
+      "time": "Time TBA",
+      "category": "GOYA 60",
+      "tone": "sand",
+      "title": "GOYA 60th Anniversary Ball",
+      "venue": "Venue to be announced",
+      "photo": "/assets/photos/goya-60-years.jpg",
+      "blurb": "Save the date. GOYA Brisbane turns 60 in 2027, and we’re marking it with a ball on Saturday 23 October. Venue, tickets and all the details are still to be announced.",
+      "tags": [
+        "GOYA 60",
+        "Social"
+      ],
+      "ticketUrl": null,
+      "date": "2027-10-23",
+      "startTime": null,
+      "archiveAt": "2027-10-24T06:00:00+10:00",
+      "endTime": null,
+      "price": null,
+      "dressCode": null,
+      "accessibility": null,
+      "updatesUrl": "https://www.instagram.com/goya.brisbane/"
     }
   ],
   "filters": [
     "All",
-    "GOYA Weekend",
+    "Steki",
     "Social",
+    "Community",
+    "GOYA 60",
     "Sports",
     "Concert"
   ],
@@ -145,14 +346,19 @@
   ],
   "gallery": [
     {
-      "src": "/assets/photos/goya-crowd.jpg",
-      "alt": "Friends dancing together at a GOYA night",
-      "caption": "Together, after dark."
+      "src": "/assets/photos/trella-crowd-purple.jpg",
+      "alt": "The Trella dance floor seen from the DJ booth",
+      "caption": "Trella ’26, wall to wall."
     },
     {
-      "src": "/assets/photos/goya-singer.jpg",
-      "alt": "A singer performing live for the GOYA crowd",
-      "caption": "One more song."
+      "src": "/assets/photos/trella-goya-shades.jpg",
+      "alt": "A friend in GOYA sunglasses at Trella",
+      "caption": "GO. YA."
+    },
+    {
+      "src": "/assets/photos/trella-circle.jpg",
+      "alt": "A circle of dancers on the Trella dance floor",
+      "caption": "The circle always forms."
     },
     {
       "src": "/assets/photos/goya-banner-team.jpg",
@@ -160,9 +366,79 @@
       "caption": "At home with the parea."
     },
     {
+      "src": "/assets/photos/trella-parea.jpg",
+      "alt": "Friends posing together on the dance floor",
+      "caption": "Came with two. Left with twenty."
+    },
+    {
+      "src": "/assets/photos/trella-girls.jpg",
+      "alt": "A group of friends together at Trella",
+      "caption": "The girls, all in."
+    },
+    {
+      "src": "/assets/photos/goya-crowd.jpg",
+      "alt": "Friends dancing together at a GOYA night",
+      "caption": "Together, after dark."
+    },
+    {
+      "src": "/assets/photos/trella-arch-duo.jpg",
+      "alt": "Two friends under the Paniyiri arches",
+      "caption": "Paniyiri weekend, sorted."
+    },
+    {
+      "src": "/assets/photos/trella-dancefloor.jpg",
+      "alt": "The dance floor in full swing at Trella",
+      "caption": "No one sitting this one out."
+    },
+    {
+      "src": "/assets/photos/goya-singer.jpg",
+      "alt": "A singer performing live for the GOYA crowd",
+      "caption": "One more song."
+    },
+    {
+      "src": "/assets/photos/trella-trella-shades.jpg",
+      "alt": "A friend in Trella heart sunglasses",
+      "caption": "Σ’ αγαπώ, Trella."
+    },
+    {
+      "src": "/assets/photos/trella-friends.jpg",
+      "alt": "A group of friends smiling at Trella",
+      "caption": "Your people are here."
+    },
+    {
+      "src": "/assets/photos/goya-team.jpg",
+      "alt": "GOYA friends gathered together at the Paniyiri stall",
+      "caption": "The people make the place."
+    },
+    {
+      "src": "/assets/photos/trella-shoulders.jpg",
+      "alt": "A friend lifted on shoulders above the crowd",
+      "caption": "Best seat in the house."
+    },
+    {
+      "src": "/assets/photos/trella-hands.jpg",
+      "alt": "Hands in the air across the Trella crowd",
+      "caption": "Hands up, Brisbane."
+    },
+    {
       "src": "/assets/photos/goya-flag.jpg",
       "alt": "An illuminated Greek flag on the wall at a GOYA gathering",
       "caption": "Our roots, carried forward."
+    },
+    {
+      "src": "/assets/photos/trella-dj-view.jpg",
+      "alt": "The DJ looking out over the Trella crowd",
+      "caption": "The view from the booth."
+    },
+    {
+      "src": "/assets/photos/trella-booth.jpg",
+      "alt": "Friends cheering beside the DJ booth",
+      "caption": "Next to the decks."
+    },
+    {
+      "src": "/assets/photos/trella-red.jpg",
+      "alt": "The crowd dancing under red lights",
+      "caption": "Opa, on repeat."
     },
     {
       "src": "/assets/photos/junior-goya.jpg",
@@ -170,9 +446,24 @@
       "caption": "Little parea. Big memories."
     },
     {
-      "src": "/assets/photos/goya-team.jpg",
-      "alt": "GOYA friends gathered together",
-      "caption": "The people make the place."
+      "src": "/assets/photos/trella-arch-trio.jpg",
+      "alt": "Three friends beside the Paniyiri arches",
+      "caption": "See you next May."
+    },
+    {
+      "src": "/assets/photos/trella-purple-crowd.jpg",
+      "alt": "A packed crowd under purple lights",
+      "caption": "Full house."
+    },
+    {
+      "src": "/assets/photos/trella-green.jpg",
+      "alt": "Friends dancing under green lights",
+      "caption": "Kefi, found."
+    },
+    {
+      "src": "/assets/photos/trella-crowd-phones.jpg",
+      "alt": "The crowd singing along with phones in the air",
+      "caption": "Everyone knows the words."
     }
   ],
   "albums": [
@@ -181,7 +472,7 @@
       "title": "Trella 2026",
       "year": "2026",
       "description": "The full photo collection, shared by GOYA.",
-      "cover": "/assets/photos/goya-crowd.jpg",
+      "cover": "/assets/photos/trella-crowd-purple.jpg",
       "coverNote": "GOYA community photograph",
       "url": "https://drive.google.com/drive/folders/131fS_Eg-21NpWN-1yXDwI1ZUHNyW9Lno"
     },
@@ -197,26 +488,55 @@
   ],
   "stories": [
     {
-      "id": "committee-2026",
-      "title": "Meet the people making it happen.",
-      "eyebrow": "Our community \u00b7 2026",
-      "image": "/assets/photos/goya-banner-team.jpg",
-      "summary": "The 2026 committee brings together six teams: events, socials, sport, Junior GOYA, faith and culture, and GOYA House.",
-      "body": "GOYA\u2019s 2026 committee announcement sets out a focus on connecting young Greek Australians in Brisbane. Six subcommittees share the work, from welcoming people to events to caring for the house and planning activities for the next generation.",
-      "url": "https://www.instagram.com/goya.brisbane/p/DWBUFulkx3_/"
+      "id": "gold-coast-greek-festival-2026",
+      "title": "Two days, one very busy frappe stall.",
+      "eyebrow": "On the road · November 2026",
+      "image": null,
+      "summary": "GOYA Brisbane teamed up with Hellenic Dancers and CYB to run the Greek coffee and frappe stall at the Gold Coast Greek Festival.",
+      "body": "On 31 October and 1 November, around 8,500 people came to HOTA for the Gold Coast Greek Festival: Greek dancing, plate smashing, Saturday night fireworks and more than 110,000 loukoumades. Our volunteers spent the weekend behind the coffee machine with Hellenic Dancers and CYB. Ευχαριστώ to everyone who gave up their weekend to help.",
+      "url": "https://www.instagram.com/goya.brisbane/p/DfrNPOyEw6Q/"
     },
     {
-      "id": "netball-2026",
-      "title": "A little team spirit.",
-      "eyebrow": "On the court \u00b7 September 2026",
+      "id": "steki-costume-night-2026",
+      "title": "ΧΑΡΑΚΤΗΡΕΣ: the costume Steki.",
+      "eyebrow": "At the Steki · October 2026",
       "image": null,
-      "summary": "GOYA\u2019s netball team took to the UQ courts, with the community invited to cheer them on.",
-      "body": "On 7 September, GOYA invited friends and supporters to UQ Netball Courts for the team\u2019s 7pm game. The activity has now finished, but the invitation says something simple about GOYA: there is room to play, support and belong.",
-      "url": "https://www.instagram.com/goya.brisbane/p/Dc7j-fgzXfK/"
+      "summary": "October’s Steki turned GOYA House into a costume party, with prizes for the best dressed.",
+      "body": "On Friday 23 October the parea arrived at GOYA House in character for To Steki: ΧΑΡΑΚΤΗΡΕΣ. Food, music, a few very committed costumes and a best-dressed prize to finish the night. Thanks to everyone who came along and made it a great one.",
+      "url": "https://www.instagram.com/goya.brisbane/p/De6Dytlk6CV/"
+    },
+    {
+      "id": "netball-runners-up-2026",
+      "title": "Runners-up, and proud of our girls.",
+      "eyebrow": "On the court · October 2026",
+      "image": null,
+      "summary": "GOYA Netball finished their season as grand finalists at UQ.",
+      "body": "The season started with a 32–2 win in just the team’s second game and ended in the grand final at the UQ netball courts on Monday 26 October. The girls finished runners-up, with the parea on the sideline all the way. Netball has wrapped up for now; our mixed social touch team is on the field on Monday nights.",
+      "url": "https://www.instagram.com/goya.brisbane/p/DfGqCBeTM2r/"
+    },
+    {
+      "id": "trella-2026",
+      "title": "Trella ’26: the night after Paniyiri.",
+      "eyebrow": "After dark · May 2026",
+      "image": "/assets/photos/trella-circle.jpg",
+      "imageAlt": "A circle of dancers on the Trella dance floor",
+      "summary": "Our Paniyiri after-party filled the dance floor on Sunday 24 May.",
+      "body": "When the festival gates closed, the parea kept going. Trella ’26 brought Paniyiri weekend to a finish with a full room, a circle that never quite stopped and more sunglasses than a night-time event strictly needs. The full photo album is in our gallery, and Trella returns on Paniyiri Sunday in 2027.",
+      "url": "https://drive.google.com/drive/folders/131fS_Eg-21NpWN-1yXDwI1ZUHNyW9Lno"
+    },
+    {
+      "id": "committee-2026",
+      "title": "Meet the people making it happen.",
+      "eyebrow": "Our community · 2026",
+      "image": "/assets/photos/goya-banner-team.jpg",
+      "summary": "The 2026 committee brings together six teams: events, socials, sport, Junior GOYA, faith and culture, and GOYA House.",
+      "body": "GOYA’s 2026 committee announcement sets out a focus on connecting young Greek Australians in Brisbane. Six subcommittees share the work, from welcoming people to events to caring for the house and planning activities for the next generation.",
+      "url": "https://www.instagram.com/goya.brisbane/p/DWBUFulkx3_/",
+      "imageAlt": "GOYA members together on the verandah of GOYA House"
     }
   ],
   "media": {
     "heroVideo": null,
-    "heroPoster": "/assets/photos/goya-crowd.jpg"
+    "heroPoster": "/assets/photos/trella-crowd-purple.jpg"
   }
 }

@@ -20,14 +20,18 @@ const GOYA_TIMELINE = [
     "The Greek Orthodox Youth of Australia — GOYA — Brisbane Branch is founded under St George, giving young Greek Australians a home of their own.",
   ],
   [
+    "2027",
+    "GOYA Brisbane turns 60. Six decades on, the same idea holds: faith, culture and a parea to share them with.",
+  ],
+  [
     "Today",
     "GOYA gathers every Friday at GOYA House — “To Steki” — on Browning St, carrying the same parea forward to a new generation.",
   ],
 ];
 
 const GOYA_EXEC = [
-  ["James Kontoudios", "President"],
-  ["Agapi Kalligeros", "Vice-President"],
+  ["Agapi Kalligeros", "President"],
+  ["Nick Penklis", "Vice-President"],
   ["Vas Karanicolas", "Secretary"],
   ["Peter Lahanas", "Treasurer"],
 ];
@@ -40,7 +44,7 @@ const GOYA_COMMITTEE = [
   ["Anna Ghorayeb", "GOYA 18+ Events · Socials"],
   ["Manning Mageros", "GOYA 18+ Events · Sports"],
   ["Steph Sakley", "Socials · Faith & Culture"],
-  ["Nick Penklis", "GOYA 18+ Events · Socials"],
+  ["James Kontoudios", "Committee member"],
   ["Jen Sakley", "Junior GOYA · Faith & Culture"],
   ["Dean Balev", "Sports & Recreation · Junior GOYA"],
   ["Thomas Paradissis", "Sports & Recreation · GOYA House"],

@@ -3,7 +3,7 @@ export const SITE = {
   // The public web address. Canonical links, the sitemap, robots.txt, social share
   // previews and calendar files are all built from this one line. When the custom
   // domain is live, change it here (no trailing slash) and redeploy.
-  url: 'https://goya-nu.vercel.app',
+  url: 'https://www.goya.org.au',
   instagram: 'https://instagram.com/goya.brisbane',
   instagramHandle: '@goya.brisbane',
   facebook: null, // e.g. 'https://facebook.com/goyabrisbane' — the icon only shows once this is set
@@ -17,7 +17,7 @@ export const SITE = {
 
 export const ROUTES = {
   home: '/', events: '/events', house: '/goya-house', about: '/about', join: '/join',
-  gallery: '/gallery', junior: '/junior-goya', netball: '/netball', stories: '/stories', contact: '/contact',
+  gallery: '/gallery', junior: '/junior-goya', netball: '/netball', sport: '/netball', stories: '/stories', contact: '/contact',
 };
 
 export const pathFor = (key) => {

@@ -15,7 +15,7 @@ const pages={
  '/join':['Join the parea · GOYA Brisbane','New to GOYA? Introduce yourself or your family before your first visit.'],
  '/contact':['Contact · GOYA Brisbane','Contact the volunteer team about events, Junior GOYA, community involvement or GOYA House hire.'],
  '/stories':['Stories from the parea · GOYA Brisbane','Read community stories and meet the people behind GOYA Brisbane.'],
- '/netball':['Netball archive · GOYA Brisbane','GOYA’s netball activity has finished. Explore the community’s next events.'],
+ '/netball':['Sport · GOYA Brisbane','Play with the parea: GOYA Brisbane’s mixed social touch team on Monday nights at UQ, and our netball grand finalists.'],
  '/admin':['Committee editor · GOYA Brisbane','Prepare public website content updates for GOYA Brisbane.'],
  '/thanks':['Thank you · GOYA Brisbane','Thanks for getting in touch with GOYA Brisbane.'],
 };

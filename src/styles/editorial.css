@@ -1610,3 +1610,126 @@ p a:not([class]) { text-decoration: underline; text-underline-offset: 3px; text-
  .footer-grid > div > a:not([aria-label])::before { inset: -12px 0; }
  .site-header nav a:not(.header-join)::before { inset: 0 -4px; }
 }
+
+/* 60th anniversary band on the home page. Gold matches the anniversary logo. */
+.sixty-band {
+  background: var(--ink-900);
+  color: #fff;
+}
+.sixty-inner {
+  display: grid;
+  gap: 32px;
+  padding-block: 72px;
+}
+.sixty-band .eyebrow {
+  color: #e2bd62;
+}
+.sixty-band h2 {
+  color: #fff;
+  margin: 0;
+}
+.sixty-gold {
+  background: linear-gradient(100deg, #bc8524, #f7d77b 45%, #d9a43a 70%, #f1cd6c);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.sixty-band p {
+  color: #ffffffd9;
+  max-width: 52ch;
+}
+.sixty-band .lead {
+  color: #fff;
+}
+.sixty-band .text-link {
+  color: #fff;
+}
+.button.button-gold {
+  background: #d9ad49;
+  border-color: #d9ad49;
+  color: var(--ink-900);
+}
+.button.button-gold:hover {
+  background: #e8c465;
+  border-color: #e8c465;
+}
+@media (min-width: 900px) {
+  .sixty-inner {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 64px;
+    padding-block: 104px;
+  }
+}
+
+/* Photo mosaic on the home page: one large photo and four small ones. */
+.moments-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+.moments-grid a {
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 1;
+  background: var(--ink-900);
+}
+.moments-grid a:first-child {
+  grid-column: span 2;
+  aspect-ratio: 3 / 2;
+}
+.moments-grid img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+.moments-grid a:hover img,
+.moments-grid a:focus-visible img {
+  transform: scale(1.04);
+}
+@media (min-width: 760px) {
+  .moments-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+  }
+  .moments-grid a:first-child {
+    grid-column: span 2;
+    grid-row: span 2;
+    aspect-ratio: auto;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .moments-grid img {
+    transition: none;
+  }
+}
+
+/* The gallery holds two dozen photos now: three across on wide screens, and portrait
+   photos are cropped from a little above centre so faces stay in frame. */
+.gallery-grid img {
+  object-position: center 35%;
+}
+@media (min-width: 1100px) {
+  .gallery-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px 24px;
+  }
+  .gallery-grid figure:nth-child(3),
+  .gallery-grid figure:nth-child(6) {
+    grid-column: auto;
+  }
+  .gallery-grid figure:nth-child(3) img,
+  .gallery-grid figure:nth-child(6) img {
+    aspect-ratio: 4/3;
+  }
+  /* Every eighth photo is a wide one across two columns (one wide plus seven standard
+     photos fills three rows exactly). 2.76:1 makes it the same height as its neighbour. */
+  .gallery-grid figure:nth-child(8n + 1) {
+    grid-column: span 2;
+  }
+  .gallery-grid figure:nth-child(8n + 1) img {
+    aspect-ratio: 2.76/1;
+    object-position: center 45%;
+  }
+}

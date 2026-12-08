@@ -9,7 +9,7 @@ test('overnight events archive at Brisbane cutoff, not at midnight',()=>{
  assert.equal(isPast(party,new Date('2026-10-03T15:00:00Z')),false);
  assert.equal(isPast(party,new Date('2026-10-04T02:00:00Z')),true);
  const parts=splitEvents(content.events,new Date('2026-10-02T00:00:00Z'));
- assert.equal(parts.upcoming.length,3);assert.equal(parts.past[0].id,'anastasia-meet-and-greet');
+ assert.equal(parts.upcoming.length,10);assert.equal(parts.past[0].id,'anastasia-meet-and-greet');
 });
 test('calendar translates Brisbane time to UTC and unknown times stay all-day',()=>{
  assert.match(calendarFile(party),/DTSTART:20261003T110000Z/);

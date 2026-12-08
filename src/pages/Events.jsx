@@ -23,7 +23,7 @@ export default function Events() {
   return (
     <>
       <PageIntro eyebrow="The GOYA calendar" title="Good times ahead.">
-        Find your next night out, catch-up or day on the field.
+        Steki nights, Trella, our 60th Anniversary Ball and everything in between.
       </PageIntro>
       <section className="container">
         {!archive && upcoming.some(e=>e.tags.includes("GOYA Weekend")) && <div className="weekend-banner">

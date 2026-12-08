@@ -9,6 +9,13 @@ import { DATA } from "../data.js";
 import { SITE } from "../site.js";
 import { Footer } from "../Chrome.jsx";
 import { EventCard } from "../ds.js";
+const MOMENTS = [
+  ["trella-circle", "A circle of dancers on the Trella dance floor"],
+  ["trella-goya-shades", "A friend in GOYA sunglasses"],
+  ["trella-girls", "A group of friends together at Trella"],
+  ["trella-hands", "Hands in the air across the crowd"],
+  ["goya-singer", "A singer performing live for the GOYA crowd"],
+];
 export default function Home() {
   const now = useEventClock();
   const { upcoming } = splitEvents(DATA.events,now);
@@ -46,7 +53,7 @@ export default function Home() {
         <div className="section-top">
           <div>
             <span className="eyebrow">On the calendar</span>
-            <h2>Your weekend, sorted.</h2>
+            <h2>What’s coming up.</h2>
           </div>
           <Link className="text-link" to="/events">
             All events ↗
@@ -60,7 +67,7 @@ export default function Home() {
         {!upcoming.length && <p className="lead">Our next gatherings are on their way. Explore past events or follow our latest announcements.</p>}
 
       </section>
-      {featured.length > 0 && <section className="container weekend-lineup" aria-label="Friday and Saturday lineup">
+      {featured.length > 0 && <section className="container weekend-lineup" aria-label="Coming up">
         {featured.map((event, index) => (
           <Link to={`/events/${event.id}`} key={event.id}>
             <span className="lineup-index">0{index + 1}</span>
@@ -71,6 +78,34 @@ export default function Home() {
           </Link>
         ))}
       </section>}
+      <section className="sixty-band" aria-labelledby="sixty-heading">
+        <div className="container sixty-inner">
+          <div>
+            <span className="eyebrow">1967 — 2027</span>
+            <h2 id="sixty-heading">
+              <span className="sixty-gold">Sixty years</span>
+              <br />
+              of parea.
+            </h2>
+          </div>
+          <div>
+            <p className="lead">GOYA Brisbane turns 60 in 2027.</p>
+            <p>
+              Generations of young Greek Australians have danced, played and
+              grown up here. We’re marking the year with our 60th Anniversary
+              Ball on Saturday 23 October 2027.
+            </p>
+            <div className="action-row">
+              <Link className="button button-gold" to="/events/goya-60th-anniversary-ball">
+                Save the date ↗
+              </Link>
+              <Link className="text-link" to="/about">
+                Read our story ↗
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
       <section className="sand-section community-feature">
         <div className="container section editorial-split">
           <div className="editorial-copy">
@@ -94,8 +129,8 @@ export default function Home() {
           </div>
           <figure>
             <SmartImage
-              src="/assets/photos/goya-banner-team.jpg"
-              alt="GOYA members gathered on the verandah with the community banner"
+              src="/assets/photos/trella-parea.jpg"
+              alt="A group of friends together on the dance floor at Trella"
               loading="lazy"
             />
             <figcaption>A familiar face. A place to belong.</figcaption>
@@ -160,6 +195,29 @@ export default function Home() {
           </div>
         </div>
       </section>
+      <section className="container section moments">
+        <div className="section-top">
+          <div>
+            <span className="eyebrow">From the parea</span>
+            <h2>Wish you were here.</h2>
+          </div>
+          <Link className="text-link" to="/gallery">
+            See the gallery ↗
+          </Link>
+        </div>
+        <div className="moments-grid">
+          {MOMENTS.map(([file, alt], i) => (
+            <Link to="/gallery" key={file} aria-label={`Open the gallery: ${alt}`}>
+              <SmartImage
+                src={`/assets/photos/${file}.jpg`}
+                alt={alt}
+                loading="lazy"
+                sizes={i === 0 ? "(min-width: 760px) 50vw, 100vw" : "(min-width: 760px) 25vw, 50vw"}
+              />
+            </Link>
+          ))}
+        </div>
+      </section>
       <FirstVisit />
       <section className="container section closing">
         <span className="eyebrow">There’s a place for you</span>
@@ -188,7 +246,7 @@ export default function Home() {
           </div>
         </div>
       </section>
-      <section className="container section community-teaser"><span className="eyebrow">From our community</span><h2>The people behind the parea.</h2><p>Meet the committee and read moments from GOYA life.</p><Link className="text-link" to="/stories">Read our stories ↗</Link></section>
+      <section className="container section community-teaser"><span className="eyebrow">From our community</span><h2>The people behind the parea.</h2><p>Meet the committee, read moments from GOYA life, or find us on the field on Monday nights.</p><div className="action-row"><Link className="text-link" to="/stories">Read our stories ↗</Link><Link className="text-link" to="/netball">GOYA sport ↗</Link></div></section>
       <Footer />
     </>
   );

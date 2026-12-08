@@ -371,5 +371,203 @@
     "src": "/assets/logo-goya-60-white-v2.webp",
     "width": 400,
     "height": 210
+  },
+  "/assets/photos/goya-60-years.jpg": {
+    "src": "/assets/photos/goya-60-years.webp",
+    "small": "/assets/photos/goya-60-years-640.webp",
+    "width": 1280,
+    "height": 853,
+    "smallWidth": 640,
+    "medium": "/assets/photos/goya-60-years-960.webp",
+    "mediumWidth": 960
+  },
+  "/assets/photos/trella-arch-duo.jpg": {
+    "src": "/assets/photos/trella-arch-duo.webp",
+    "small": "/assets/photos/trella-arch-duo-640.webp",
+    "width": 1200,
+    "height": 1800,
+    "smallWidth": 640,
+    "medium": "/assets/photos/trella-arch-duo-960.webp",
+    "mediumWidth": 960
+  },
+  "/assets/photos/trella-arch-trio.jpg": {
+    "src": "/assets/photos/trella-arch-trio.webp",
+    "small": "/assets/photos/trella-arch-trio-640.webp",
+    "width": 1200,
+    "height": 1800,
+    "smallWidth": 640,
+    "medium": "/assets/photos/trella-arch-trio-960.webp",
+    "mediumWidth": 960
+  },
+  "/assets/photos/trella-booth.jpg": {
+    "src": "/assets/photos/trella-booth.webp",
+    "small": "/assets/photos/trella-booth-640.webp",
+    "width": 1200,
+    "height": 1800,
+    "smallWidth": 640,
+    "medium": "/assets/photos/trella-booth-960.webp",
+    "mediumWidth": 960
+  },
+  "/assets/photos/trella-circle.jpg": {
+    "src": "/assets/photos/trella-circle.webp",
+    "small": "/assets/photos/trella-circle-640.webp",
+    "width": 1280,
+    "height": 853,
+    "smallWidth": 640,
+    "medium": "/assets/photos/trella-circle-960.webp",
+    "mediumWidth": 960
+  },
+  "/assets/photos/trella-crowd-phones.jpg": {
+    "src": "/assets/photos/trella-crowd-phones.webp",
+    "small": "/assets/photos/trella-crowd-phones-640.webp",
+    "width": 1200,
+    "height": 1800,
+    "smallWidth": 640,
+    "medium": "/assets/photos/trella-crowd-phones-960.webp",
+    "mediumWidth": 960
+  },
+  "/assets/photos/trella-crowd-purple.jpg": {
+    "src": "/assets/photos/trella-crowd-purple.webp",
+    "small": "/assets/photos/trella-crowd-purple-640.webp",
+    "width": 1280,
+    "height": 853,
+    "smallWidth": 640,
+    "medium": "/assets/photos/trella-crowd-purple-960.webp",
+    "mediumWidth": 960
+  },
+  "/assets/photos/trella-dancefloor.jpg": {
+    "src": "/assets/photos/trella-dancefloor.webp",
+    "small": "/assets/photos/trella-dancefloor-640.webp",
+    "width": 1280,
+    "height": 853,
+    "smallWidth": 640,
+    "medium": "/assets/photos/trella-dancefloor-960.webp",
+    "mediumWidth": 960
+  },
+  "/assets/photos/trella-dj-view.jpg": {
+    "src": "/assets/photos/trella-dj-view.webp",
+    "small": "/assets/photos/trella-dj-view-640.webp",
+    "width": 1280,
+    "height": 853,
+    "smallWidth": 640,
+    "medium": "/assets/photos/trella-dj-view-960.webp",
+    "mediumWidth": 960
+  },
+  "/assets/photos/trella-floor.jpg": {
+    "src": "/assets/photos/trella-floor.webp",
+    "small": "/assets/photos/trella-floor-640.webp",
+    "width": 1280,
+    "height": 853,
+    "smallWidth": 640,
+    "medium": "/assets/photos/trella-floor-960.webp",
+    "mediumWidth": 960
+  },
+  "/assets/photos/trella-friends.jpg": {
+    "src": "/assets/photos/trella-friends.webp",
+    "small": "/assets/photos/trella-friends-640.webp",
+    "width": 1280,
+    "height": 853,
+    "smallWidth": 640,
+    "medium": "/assets/photos/trella-friends-960.webp",
+    "mediumWidth": 960
+  },
+  "/assets/photos/trella-girls.jpg": {
+    "src": "/assets/photos/trella-girls.webp",
+    "small": "/assets/photos/trella-girls-640.webp",
+    "width": 1280,
+    "height": 853,
+    "smallWidth": 640,
+    "medium": "/assets/photos/trella-girls-960.webp",
+    "mediumWidth": 960
+  },
+  "/assets/photos/trella-goya-shades.jpg": {
+    "src": "/assets/photos/trella-goya-shades.webp",
+    "small": "/assets/photos/trella-goya-shades-640.webp",
+    "width": 1200,
+    "height": 1800,
+    "smallWidth": 640,
+    "medium": "/assets/photos/trella-goya-shades-960.webp",
+    "mediumWidth": 960
+  },
+  "/assets/photos/trella-green.jpg": {
+    "src": "/assets/photos/trella-green.webp",
+    "small": "/assets/photos/trella-green-640.webp",
+    "width": 1200,
+    "height": 1800,
+    "smallWidth": 640,
+    "medium": "/assets/photos/trella-green-960.webp",
+    "mediumWidth": 960
+  },
+  "/assets/photos/trella-hands.jpg": {
+    "src": "/assets/photos/trella-hands.webp",
+    "small": "/assets/photos/trella-hands-640.webp",
+    "width": 1200,
+    "height": 1800,
+    "smallWidth": 640,
+    "medium": "/assets/photos/trella-hands-960.webp",
+    "mediumWidth": 960
+  },
+  "/assets/photos/trella-parea.jpg": {
+    "src": "/assets/photos/trella-parea.webp",
+    "small": "/assets/photos/trella-parea-640.webp",
+    "width": 1200,
+    "height": 1800,
+    "smallWidth": 640,
+    "medium": "/assets/photos/trella-parea-960.webp",
+    "mediumWidth": 960
+  },
+  "/assets/photos/trella-purple-crowd.jpg": {
+    "src": "/assets/photos/trella-purple-crowd.webp",
+    "small": "/assets/photos/trella-purple-crowd-640.webp",
+    "width": 1200,
+    "height": 1800,
+    "smallWidth": 640,
+    "medium": "/assets/photos/trella-purple-crowd-960.webp",
+    "mediumWidth": 960
+  },
+  "/assets/photos/trella-red-crowd.jpg": {
+    "src": "/assets/photos/trella-red-crowd.webp",
+    "small": "/assets/photos/trella-red-crowd-640.webp",
+    "width": 1200,
+    "height": 1800,
+    "smallWidth": 640,
+    "medium": "/assets/photos/trella-red-crowd-960.webp",
+    "mediumWidth": 960
+  },
+  "/assets/photos/trella-red.jpg": {
+    "src": "/assets/photos/trella-red.webp",
+    "small": "/assets/photos/trella-red-640.webp",
+    "width": 1200,
+    "height": 1800,
+    "smallWidth": 640,
+    "medium": "/assets/photos/trella-red-960.webp",
+    "mediumWidth": 960
+  },
+  "/assets/photos/trella-shades-duo.jpg": {
+    "src": "/assets/photos/trella-shades-duo.webp",
+    "small": "/assets/photos/trella-shades-duo-640.webp",
+    "width": 1200,
+    "height": 1800,
+    "smallWidth": 640,
+    "medium": "/assets/photos/trella-shades-duo-960.webp",
+    "mediumWidth": 960
+  },
+  "/assets/photos/trella-shoulders.jpg": {
+    "src": "/assets/photos/trella-shoulders.webp",
+    "small": "/assets/photos/trella-shoulders-640.webp",
+    "width": 1200,
+    "height": 1800,
+    "smallWidth": 640,
+    "medium": "/assets/photos/trella-shoulders-960.webp",
+    "mediumWidth": 960
+  },
+  "/assets/photos/trella-trella-shades.jpg": {
+    "src": "/assets/photos/trella-trella-shades.webp",
+    "small": "/assets/photos/trella-trella-shades-640.webp",
+    "width": 1200,
+    "height": 1800,
+    "smallWidth": 640,
+    "medium": "/assets/photos/trella-trella-shades-960.webp",
+    "mediumWidth": 960
   }
 }

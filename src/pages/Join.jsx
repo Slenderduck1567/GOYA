@@ -68,8 +68,8 @@ export default function Join() {
           </p>
           <SmartImage
             className="form-intro-photo"
-            src="/assets/photos/goya-banner-team.jpg"
-            alt="GOYA friends welcoming the parea at the house"
+            src="/assets/photos/trella-friends.jpg"
+            alt="A group of GOYA friends smiling together at Trella"
             loading="lazy"
           />
         </div>

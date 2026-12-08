@@ -37,7 +37,7 @@ export default function Gallery() {
               <span aria-hidden="true">↗</span>
             </button>
             <figcaption>
-              <span>0{i + 1}</span>
+              <span>{String(i + 1).padStart(2, "0")}</span>
               {p.caption}
             </figcaption>
           </figure>
