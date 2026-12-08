@@ -32,7 +32,7 @@ function eventDescription(e){
  return clip(`${when}. ${e.blurb}`,200);
 }
 const organization={'@type':'Organization','@id':`${ORIGIN}/#organization`,name:SITE_NAME,alternateName:'Greek Orthodox Youth of Australia, Brisbane',url:`${ORIGIN}/`,
- logo:{'@type':'ImageObject',url:`${ORIGIN}/assets/logo-goya-ink.png`,width:1732,height:908},email:SITE.email,foundingDate:'1967',
+ logo:{'@type':'ImageObject',url:`${ORIGIN}/assets/logo-goya-60-ink.png`,width:1732,height:908},email:SITE.email,foundingDate:'1967',
  address:{'@type':'PostalAddress',streetAddress:'22A Browning St',addressLocality:'South Brisbane',addressRegion:'QLD',postalCode:'4101',addressCountry:'AU'},
  sameAs:['https://www.instagram.com/goya.brisbane/']};
 const website={'@type':'WebSite','@id':`${ORIGIN}/#website`,name:SITE_NAME,url:`${ORIGIN}/`,inLanguage:'en-AU',publisher:{'@id':organization['@id']}};

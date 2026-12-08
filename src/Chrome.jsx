@@ -19,7 +19,7 @@ export function Header({ onMenu, transparent, current, menuOpen }) {
     <header className={`site-header ${transparent ? "is-transparent" : ""}`}>
       <Link to="/" aria-label="GOYA Brisbane — home" className="brand">
         <SmartImage
-          src={`/assets/logo-goya-${transparent ? "white" : "ink"}.png`}
+          src={`/assets/logo-goya-60-${transparent ? "white" : "ink"}.png`}
           alt="GOYA"
         />
       </Link>
@@ -168,7 +168,7 @@ export function Footer() {
           <Link to="/" aria-label="GOYA home">
             <SmartImage
               className="footer-logo"
-              src="/assets/logo-goya-white.png"
+              src="/assets/logo-goya-60-white.png"
               alt="GOYA"
             />
           </Link>

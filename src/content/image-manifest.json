@@ -361,5 +361,15 @@
     "src": "/assets/team/sofia-papas-crop.jpg",
     "width": 241,
     "height": 246
+  },
+  "/assets/logo-goya-60-ink.png": {
+    "src": "/assets/logo-goya-60-ink.webp",
+    "width": 400,
+    "height": 210
+  },
+  "/assets/logo-goya-60-white.png": {
+    "src": "/assets/logo-goya-60-white.webp",
+    "width": 400,
+    "height": 210
   }
 }

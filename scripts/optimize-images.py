@@ -17,7 +17,10 @@ from PIL import Image
 PUBLIC = Path('public')
 PHOTOS = PUBLIC / 'assets/photos'
 MANIFEST = Path('src/content/image-manifest.json')
-LOGOS = [('logo-goya-ink.png', 400), ('logo-goya-white.png', 400), ('seal-white.png', 160)]
+# The 60th anniversary logo (gold G and crest) is the one the site shows; the original
+# black and white logos are kept so it can be switched back after the anniversary year.
+LOGOS = [('logo-goya-60-ink.png', 400), ('logo-goya-60-white.png', 400),
+         ('logo-goya-ink.png', 400), ('logo-goya-white.png', 400), ('seal-white.png', 160)]
 
 
 def photos(sizes=((1280, ''), (960, '-960'), (640, '-640'))):
