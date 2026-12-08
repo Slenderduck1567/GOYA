@@ -5,3 +5,6 @@ dist
 .DS_Store
 
 work/
+
+# Python cache from scripts/optimize-images.py
+__pycache__/
